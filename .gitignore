@@ -1,0 +1,6 @@
+bin/
+*.class
+*.docx
+*.pdf
+*.png
+.DS_Store
